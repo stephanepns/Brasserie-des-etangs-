@@ -2,7 +2,7 @@
  "nomBrasserie": "Brasserie des Étangs",
  "description": "Bière artisanale",
  "telephone": "+33781334467",
- "dateExport": "2026-12-08T07:33:27.843075",
+ "dateExport": "2026-12-11T16:41:33.896428",
  "bieres": [
   {
    "nom": "Blonde au Miel Kveik",
@@ -12,7 +12,7 @@
    "prix": 2.0,
    "apogee": "optimal",
    "apogeeLabel": "Prete a boire",
-   "joursDepuisEmbouteillage": 63,
+   "joursDepuisEmbouteillage": 67,
    "dluo": "2027-04-05T00:00:00.000"
   },
   {
@@ -23,7 +23,7 @@
    "prix": 3.0,
    "apogee": "optimal",
    "apogeeLabel": "Prete a boire",
-   "joursDepuisEmbouteillage": 59,
+   "joursDepuisEmbouteillage": 63,
    "dluo": "2027-04-09T00:00:00.000"
   },
   {
@@ -34,7 +34,7 @@
    "prix": 2.0,
    "apogee": "optimal",
    "apogeeLabel": "Prete a boire",
-   "joursDepuisEmbouteillage": 48,
+   "joursDepuisEmbouteillage": 51,
    "dluo": "2027-04-20T00:00:00.000"
   },
   {
@@ -45,7 +45,7 @@
    "prix": 2.0,
    "apogee": "optimal",
    "apogeeLabel": "Prete a boire",
-   "joursDepuisEmbouteillage": 36,
+   "joursDepuisEmbouteillage": 39,
    "dluo": "2027-05-01T00:00:00.000"
   },
   {
@@ -56,7 +56,7 @@
    "prix": 2.5,
    "apogee": "optimal",
    "apogeeLabel": "Prete a boire",
-   "joursDepuisEmbouteillage": 30,
+   "joursDepuisEmbouteillage": 34,
    "dluo": "2027-05-07T00:00:00.000"
   },
   {
@@ -67,7 +67,7 @@
    "prix": 2.5,
    "apogee": "optimal",
    "apogeeLabel": "Prete a boire",
-   "joursDepuisEmbouteillage": 18,
+   "joursDepuisEmbouteillage": 22,
    "dluo": "2027-05-19T00:00:00.000"
   },
   {
@@ -77,8 +77,8 @@
    "nombreBouteilles": 50,
    "prix": 2.5,
    "apogee": "tropJeune",
-   "apogeeLabel": "Encore 19j",
-   "joursDepuisEmbouteillage": 2,
+   "apogeeLabel": "Encore 15j",
+   "joursDepuisEmbouteillage": 6,
    "dluo": "2027-06-05T00:00:00.000"
   }
  ]
